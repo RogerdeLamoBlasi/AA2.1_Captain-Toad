@@ -18,6 +18,14 @@
 		{
 			"Name": "BeziSidekickUnreal",
 			"Enabled": false
+		},
+		{
+			"Name": "Aura",
+			"Enabled": false,
+			"SupportedTargetPlatforms": [
+				"Win64",
+				"Mac"
+			]
 		}
 	],
 	"AdditionalPluginDirectories": [
